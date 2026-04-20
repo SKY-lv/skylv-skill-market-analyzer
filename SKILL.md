@@ -1,8 +1,8 @@
 ---
 name: skill-market-analyzer
 slug: skylv-skill-market-analyzer
-version: 1.0.0
-description: "ClawHub 技能市场数据分析。热门技能追踪、趋势预测、竞品分析、定价策略。Triggers: skill market, clawhub analysis, market trends, competitor analysis, skill pricing."
+version: 1.0.2
+description: ClawHub skill market analyzer. Tracks trending skills, competitor analysis, and pricing strategy insights. Triggers: skill market, clawhub analytics, skill trends.
 author: SKY-lv
 license: MIT
 tags: [clawhub, market-analysis, data, trends, competitor]
